@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.25.0",
-    "generatedAt": "2026-12-04T06:06:52.494779379Z",
+    "version": "1.26.0",
+    "generatedAt": "2026-12-04T06:14:05.173295016Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -1708,7 +1708,71 @@
       },
       "property": {
         "name": "양양 해뜨는창문 애견동반 오션뷰펜션",
-        "images": [ ],
+        "images": [
+          {
+            "id": "01a23fb0-374a-7e76-9a85-a720506ea862",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/property_thumbnail/1796364842501-qspoitbmge.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_thumbnail"
+          },
+          {
+            "id": "01a23fb0-37a7-7d54-a034-212d330bf124",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/property_exterior/1796364842501-e1dnc5chbm.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a23fb0-3777-7bde-ae5c-5ae0be4f769e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/property_exterior/1796364842504-extghtc6a0.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a23fb0-37b5-792b-845f-9879c867dd3c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/property_exterior/1796364842504-b125i2r39o.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a23fb0-3815-7fba-87a7-efbfc1978891",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/property_exterior/1796364842501-s7ps4btu5t.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a23fb0-37a0-79eb-b824-4824a573a3c0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/property_exterior/1796364842503-xav98a544d.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a23fb0-372c-77ba-b304-dd4fd1688ab4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/property_exterior/1796364842502-uhdk0wrrms.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          }
+        ],
         "nameEn": "Yangyang Sunrise Window Ocean View Pension"
       },
       "roomtypes": [
