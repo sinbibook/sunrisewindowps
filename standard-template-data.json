@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-04T02:46:13.072462355Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-04T02:47:29.738121109Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -9,7 +9,7 @@
   "property": {
     "id": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "name": "양양 해뜨는창문 애견동반 오션뷰펜션",
-    "nameEn": "Yangyang Sunrise Window Ocean View Pensi",
+    "nameEn": "Yangyang Sunrise Window Ocean View Pension",
     "description": "창밖으로 펼쳐지는 정암해수욕장의 파노라마 오션뷰, 사랑하는 반려견과 바베큐까지 즐기는 양양 해뜨는창문 애견동반 오션뷰 펜션입니다.",
     "subtitle": "",
     "address": "강원특별자치도 양양군 강현면 동해대로 3359 해뜨는창문 애견동반 오션뷰펜션",
@@ -1286,7 +1286,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": " "
               },
               "closing": {
                 "title": " ",
@@ -1311,6 +1311,22 @@
                     "id": "01a23eef-8fd4-7e6e-ba0a-0103011a60a3",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/index_essence/1796352216731-lap1r7rugk.jpg",
                     "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a23ef3-17bd-70d0-b86e-9c5c2b7d68f1",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/index_essence/1796352448183-76h5vx6quz.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a23ef3-17d4-7875-b56e-06ff4b5c40e3",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/index_essence/1796352448187-9s977bihq0.jpg",
+                    "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1495,7 +1511,7 @@
       "property": {
         "name": "양양 해뜨는창문 애견동반 오션뷰펜션",
         "images": [ ],
-        "nameEn": "Yangyang Sunrise Window Ocean View Pensi"
+        "nameEn": "Yangyang Sunrise Window Ocean View Pension"
       },
       "roomtypes": [
         {
