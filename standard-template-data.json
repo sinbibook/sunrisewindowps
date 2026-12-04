@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-04T02:59:02.721767378Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-04T03:02:44.966009086Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -196,7 +196,7 @@
       {
         "id": "01a23ec8-3438-7471-8a6d-859b9276ac94",
         "name": "정암해변",
-        "description": "",
+        "description": "조금만 걸음을 옮기면 마주하는 바다 풍경이\n일상의 흐름을 잠시 멈추게 합니다.",
         "usageGuide": "",
         "displayOrder": 3,
         "images": [
@@ -220,14 +220,6 @@
             "id": "01a23ec8-4bbd-7a12-bc47-3a1654365e80",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23ec8-3438-7471-8a6d-859b9276ac94/main/1796349643257-0nu7y51ulv.jpg",
             "sortOrder": 2,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a23ece-277d-7834-b7bb-0d2392281cce",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23ec8-3438-7471-8a6d-859b9276ac94/main/1796350026985-pureiy5a7d.jpg",
-            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -1496,7 +1488,7 @@
                     {
                       "id": "01a23efd-a72c-7efc-bb05-bd0ef1a3abc2",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796353140225-3jyn55h1lk.jpg",
-                      "sortOrder": 3,
+                      "sortOrder": 1,
                       "description": "",
                       "isSelected": true,
                       "blockId": "b2562cdb-426a-455a-9f54-42ab4925af08"
@@ -1511,7 +1503,7 @@
                     {
                       "id": "01a23efb-7877-7eee-8009-b71ff5f9e6b0",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997138-o08quismwc.jpg",
-                      "sortOrder": 1,
+                      "sortOrder": 2,
                       "description": "",
                       "isSelected": true,
                       "blockId": "255cae6b-0b96-4428-ae42-1b1fc4c7bcf2"
@@ -1526,7 +1518,7 @@
                     {
                       "id": "01a23efb-7a35-7a65-82ca-c40bb8cb5c43",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997136-0or4yjs3kn.jpg",
-                      "sortOrder": 2,
+                      "sortOrder": 3,
                       "description": "",
                       "isSelected": true,
                       "blockId": "2cc6abb0-637e-4876-a264-c2328c85d4ec"
@@ -1546,7 +1538,16 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ]
+                "images": [
+                  {
+                    "id": "01a23f01-0cca-7017-85cb-bb7b38f7232a",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/reservation_hero/1796353362702-x5h5urjfet.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ]
               },
               "about": {
                 "title": "",
