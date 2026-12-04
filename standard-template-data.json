@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.24.0",
-    "generatedAt": "2026-12-04T06:04:18.297657284Z",
+    "version": "1.25.0",
+    "generatedAt": "2026-12-04T06:06:52.494779379Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -307,52 +307,77 @@
     },
     "images": [
       {
-        "thumbnail": [ ],
-        "exterior": [
+        "thumbnail": [
           {
-            "id": "01a23fa4-5d98-7254-832a-26c93a86b6ed",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065901-fipnc0wm48.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a23fa4-5d8d-722a-8af0-ddf99ba1f4e3",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065897-9xt5asitgm.jpg",
+            "id": "01a23fa9-257b-76a3-9ea5-ee0aad4cd294",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/FyWKfjsEPd2H.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
-          },
+          }
+        ],
+        "exterior": [
           {
-            "id": "01a23fa4-5d8c-7e87-a7bd-5955e721f201",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065906-avhqlitzza.jpg",
+            "id": "01a23fa9-257b-79b4-8046-dc0c3789f452",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/XgrxG6wQJK7d.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a23fa4-5d9a-75b6-87a6-55b341a831de",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065907-iuuju72wub.jpg",
+            "id": "01a23fa9-257b-7d56-bc7b-bc950e68e0fd",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/fgVpMnFLvGCj.jpg",
             "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a23fa4-5dd1-7c89-895c-5e7be10ba9c1",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065905-r7ttnhy9rv.jpg",
+            "id": "01a23fa9-257b-7f7a-a2a1-ad3269f78d44",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/t9NhslcpQvb5.jpg",
             "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a23fa4-5d93-76e4-9654-99ae49b92f48",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065901-ygajyrgciy.jpg",
+            "id": "01a23fa9-257c-71ea-b440-cc7f5ea4aa71",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/6GcbhY2IJ13U.jpg",
             "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa9-257c-7487-88a4-94f46654f1c5",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/xihZFAIgdqV5.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa9-257c-7686-8c8a-6ee033fca79d",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/zSo2hb0mT1GN.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa9-257c-783b-a27d-a5fa90234ba6",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/TNjSHlioVOrs.jpg",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa9-257c-7b13-afcb-0668b62f4aea",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/04/sSZ9KxMNVovR.jpg",
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
