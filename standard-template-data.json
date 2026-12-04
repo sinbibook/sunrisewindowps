@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.19.0",
-    "generatedAt": "2026-12-04T03:27:30.338817866Z",
+    "version": "1.20.0",
+    "generatedAt": "2026-12-04T03:39:09.659595Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -307,8 +307,82 @@
     },
     "images": [
       {
-        "thumbnail": [ ],
-        "exterior": [ ],
+        "thumbnail": [
+          {
+            "id": "01a23f22-3944-79e2-899f-bc8733f9a87b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/thumbnail/1796355536889-h4w84nyb5v.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
+        "exterior": [
+          {
+            "id": "01a23f22-39b0-7e37-84dc-ce841af9d226",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796355536885-czogf5qx6o.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23f22-390f-7701-9025-881f67c54e69",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796355536887-6c33ou8o92.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23f22-39bc-7094-847f-23acc7bca2b5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796355536891-mgwlbsmf9n.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23f22-393f-7474-86ed-493f11e8a091",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796355536888-y3vwv12442.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23f22-3958-7315-a4e0-65f1a80cdc14",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796355536888-l9etauw2a8.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23f22-3971-77d6-a48f-67c9c16290de",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796355536891-p439oprdzk.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23f22-392b-7566-89ba-6d84e3d36236",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796355536891-dpy6ncles3.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23f22-3953-7c57-b121-7a025be2a306",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796355536891-q1mu5ynfev.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
         "surrounding": [ ],
         "commonArea": [ ]
       }
