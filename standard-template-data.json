@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.10.0",
-    "generatedAt": "2026-12-04T03:06:09.847664739Z",
+    "version": "1.11.0",
+    "generatedAt": "2026-12-04T03:16:25.320345955Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -1171,7 +1171,16 @@
     "templateType": "full_banner_wipe",
     "images": [
       {
-        "logo": [ ]
+        "logo": [
+          {
+            "id": "01a23f0d-90e4-77d3-974b-f3bed88d995a",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/logo/1796354183056-4yyjwi337g.png",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
       }
     ],
     "seo": {
@@ -1321,7 +1330,7 @@
                 "description": ""
               },
               "gallery": {
-                "title": "",
+                "title": "Special Offers",
                 "images": [
                   {
                     "id": "01a23eef-9278-74c8-90c6-3a612ec3e075",
@@ -1366,7 +1375,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": " 양양 해뜨는창문 애견동반 오션뷰펜션만의 특별함"
               },
               "signature": {
                 "title": "",
