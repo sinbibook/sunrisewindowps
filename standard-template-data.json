@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.7.0",
-    "generatedAt": "2026-12-04T02:56:40.072239907Z",
+    "version": "1.8.0",
+    "generatedAt": "2026-12-04T02:59:02.721767378Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -1399,7 +1399,16 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ]
+                "images": [
+                  {
+                    "id": "01a23efd-a71f-732e-a5ea-8b045ba694c0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/directions_hero/1796353140226-pw3wx4ugyl.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ]
               },
               "notice": {
                 "title": "",
@@ -1485,9 +1494,9 @@
                   "title": "With Pet",
                   "images": [
                     {
-                      "id": "01a23efb-78ae-7ae9-8af8-bdcfb93f83df",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997156-1a145p3f34.jpg",
-                      "sortOrder": 1,
+                      "id": "01a23efd-a72c-7efc-bb05-bd0ef1a3abc2",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796353140225-3jyn55h1lk.jpg",
+                      "sortOrder": 3,
                       "description": "",
                       "isSelected": true,
                       "blockId": "b2562cdb-426a-455a-9f54-42ab4925af08"
@@ -1502,7 +1511,7 @@
                     {
                       "id": "01a23efb-7877-7eee-8009-b71ff5f9e6b0",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997138-o08quismwc.jpg",
-                      "sortOrder": 2,
+                      "sortOrder": 1,
                       "description": "",
                       "isSelected": true,
                       "blockId": "255cae6b-0b96-4428-ae42-1b1fc4c7bcf2"
@@ -1517,7 +1526,7 @@
                     {
                       "id": "01a23efb-7a35-7a65-82ca-c40bb8cb5c43",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997136-0or4yjs3kn.jpg",
-                      "sortOrder": 3,
+                      "sortOrder": 2,
                       "description": "",
                       "isSelected": true,
                       "blockId": "2cc6abb0-637e-4876-a264-c2328c85d4ec"
@@ -1565,15 +1574,33 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a23efd-a72f-7a06-8cbe-3936d5486190",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/layout_map_hero/1796353140225-8b787f1pq7.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "description": ""
               },
               "about": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a23efd-a810-78a4-aa0c-181316d9c293",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/layout_map_about/1796353140229-mn4uqoyr6e.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "description": ""
               },
-              "enabled": false
+              "enabled": true
             }
           ]
         },
