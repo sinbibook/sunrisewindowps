@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.22.0",
-    "generatedAt": "2026-12-04T05:55:38.490716691Z",
+    "version": "1.23.0",
+    "generatedAt": "2026-12-04T06:01:59.854049415Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -308,7 +308,56 @@
     "images": [
       {
         "thumbnail": [ ],
-        "exterior": [ ],
+        "exterior": [
+          {
+            "id": "01a23fa4-5d98-7254-832a-26c93a86b6ed",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065901-fipnc0wm48.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa4-5d8d-722a-8af0-ddf99ba1f4e3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065897-9xt5asitgm.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa4-5d8c-7e87-a7bd-5955e721f201",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065906-avhqlitzza.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa4-5d9a-75b6-87a6-55b341a831de",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065907-iuuju72wub.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa4-5dd1-7c89-895c-5e7be10ba9c1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065905-r7ttnhy9rv.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a23fa4-5d93-76e4-9654-99ae49b92f48",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/property/01a21bea-2bb7-7281-96df-ddc9f8cbed09/exterior/1796364065901-ygajyrgciy.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
         "surrounding": [ ],
         "commonArea": [ ]
       }
