@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.15.0",
-    "generatedAt": "2026-12-04T03:24:04.698631504Z",
+    "version": "1.16.0",
+    "generatedAt": "2026-12-04T03:24:44.738920940Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -1414,7 +1414,7 @@
           "sections": [
             {
               "hero": {
-                "title": "",
+                "title": "Sunrise Window",
                 "images": [
                   {
                     "id": "01a23efb-7a48-7cdf-848a-98ecf528d3cd",
@@ -1465,7 +1465,7 @@
                     "blockId": null
                   }
                 ],
-                "description": ""
+                "description": "창 너머로 번지는 아침빛에 바다가 조금씩 밝아옵니다.\n창가에 앉아 물결을 바라보다 보면 어느새 아침이 깊어집니다.\n곁에 있는 사람과 이야기를 나누고, 마음이 내키면 해변을 걸어보세요."
               },
               "about": [
                 {
