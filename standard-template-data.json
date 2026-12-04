@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.5.0",
-    "generatedAt": "2026-12-04T02:48:09.754915611Z",
+    "version": "1.6.0",
+    "generatedAt": "2026-12-04T02:51:27.804607146Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -1343,7 +1343,7 @@
                     "id": "01a23eef-9278-74c8-90c6-3a612ec3e075",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/index_gallery/1796352216731-92k4u0pxgk.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": "함께하는 추억",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1351,7 +1351,7 @@
                     "id": "01a23eef-908e-7d40-a863-bb5a7f0c4958",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/index_gallery/1796352216730-ijui4sj762.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "여유로운 공간 속 한끼",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1359,7 +1359,7 @@
                     "id": "01a23eef-9110-7cd7-bd0a-461938a907c9",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/index_gallery/1796352216731-5i622t3ecx.jpg",
                     "sortOrder": 2,
-                    "description": "",
+                    "description": "자연을 마주하는 시간",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1367,7 +1367,7 @@
                     "id": "01a23eef-9111-7a38-8027-5a5c6a8c2a9d",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/index_gallery/1796352216735-00uh50jsz4.jpg",
                     "sortOrder": 3,
-                    "description": "",
+                    "description": "창 너머의 힐링",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1375,7 +1375,7 @@
                     "id": "01a23eef-906f-78ba-9033-78ca750893d6",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/index_gallery/1796352216733-ar5tvq0uji.jpg",
                     "sortOrder": 4,
-                    "description": "",
+                    "description": "편안한 휴식",
                     "isSelected": true,
                     "blockId": null
                   }
