@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.6.0",
-    "generatedAt": "2026-12-04T02:51:27.804607146Z",
+    "version": "1.7.0",
+    "generatedAt": "2026-12-04T02:56:40.072239907Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -1413,10 +1413,120 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a23efb-7a48-7cdf-848a-98ecf528d3cd",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_hero/1796352997136-zur60midw0.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a23efb-78b9-7c4c-878b-4f64d9c7c95f",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_hero/1796352997104-s8xqmqafsj.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a23efb-7a93-7b1c-a61b-eb7071558fd9",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_hero/1796352997136-uab3no47br.jpg",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a23efb-7a98-7d81-be9a-2c620e6f0861",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_hero/1796352997136-oi4ldsjxix.jpg",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a23efb-7885-712f-9d2d-ac40ca2b9d94",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_hero/1796352997136-cabupvnkdd.jpg",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a23efb-78d7-7d91-ac69-cbdf5a4c6fbc",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_hero/1796352997106-vvhqb6wxrl.jpg",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "description": ""
               },
-              "about": [ ]
+              "about": [
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a23efb-7812-78ab-b19e-f3fcef7e930c",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997105-9dkpop2yos.jpg",
+                      "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "024713be-a8c9-4c46-9226-e13dba72884e"
+                    }
+                  ],
+                  "blockId": "024713be-a8c9-4c46-9226-e13dba72884e",
+                  "description": ""
+                },
+                {
+                  "title": "With Pet",
+                  "images": [
+                    {
+                      "id": "01a23efb-78ae-7ae9-8af8-bdcfb93f83df",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997156-1a145p3f34.jpg",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "b2562cdb-426a-455a-9f54-42ab4925af08"
+                    }
+                  ],
+                  "blockId": "b2562cdb-426a-455a-9f54-42ab4925af08",
+                  "description": "소중한 반려견과 함께하는 여행이\n더욱 자연스럽고 편안하게 이어질 수 있도록 준비했습니다."
+                },
+                {
+                  "title": "Barbecue",
+                  "images": [
+                    {
+                      "id": "01a23efb-7877-7eee-8009-b71ff5f9e6b0",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997138-o08quismwc.jpg",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "255cae6b-0b96-4428-ae42-1b1fc4c7bcf2"
+                    }
+                  ],
+                  "blockId": "255cae6b-0b96-4428-ae42-1b1fc4c7bcf2",
+                  "description": "가볍게 모여 앉아 나누는 식사 속에서\n자연스럽게 하루의 이야기가 이어집니다."
+                },
+                {
+                  "title": "Beach",
+                  "images": [
+                    {
+                      "id": "01a23efb-7a35-7a65-82ca-c40bb8cb5c43",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23ed1-f06b-787b-888a-d9da00e2967f/main_about/1796352997136-0or4yjs3kn.jpg",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "2cc6abb0-637e-4876-a264-c2328c85d4ec"
+                    }
+                  ],
+                  "blockId": "2cc6abb0-637e-4876-a264-c2328c85d4ec",
+                  "description": "잔잔한 바람과 아름다운 풍경을 바라보며\n여유로운 시간을 느껴보세요."
+                }
+              ]
             }
           ]
         },
