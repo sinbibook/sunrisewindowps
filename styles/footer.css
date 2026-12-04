@@ -1,0 +1,308 @@
+footer {
+    background-color: var(--color-secondary, #658399);
+    color: #fff;
+    padding: 40px 0;
+}
+
+.footer-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    position: relative;
+}
+
+.footer-content::before {
+    content: '';
+    position: absolute;
+    left: 30%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 80px;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.footer-left {
+    flex: 0 0 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* 로고 이미지는 원본 크기 그대로 커지지 않게 폭을 묶는다 (최대 200px) */
+.footer-logo-image {
+    width: 100%;
+    max-width: 200px;
+}
+
+.footer-logo-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.footer-logo-text {
+    font-family: var(--font-en-main);
+    font-size: 28px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.footer-phone {
+    margin-top: 12px;
+}
+
+.footer-phone-text {
+    font-size: 24px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-phone-text::before {
+    content: '📞';
+    font-size: 20px;
+    filter: brightness(0) invert(1);
+}
+
+.footer-right {
+    flex: 0 0 65%;
+    min-width: 0;
+    padding-left: 40px;
+}
+
+.footer-contact-info {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: auto auto;
+    gap: 35px 20px;
+    grid-template-areas:
+        "business social"
+        "business copyright";
+}
+
+.footer-business-info {
+    grid-area: business;
+}
+
+.footer-info-line {
+    font-size: 13px;
+    opacity: 0.9;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.social-section {
+    grid-area: social;
+    text-align: right;
+}
+
+.footer-copyright {
+    grid-area: copyright;
+    font-size: 12px;
+    opacity: 0.8;
+    margin: 0;
+    text-align: right;
+}
+
+.social-links {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    text-decoration: none;
+    color: #fff;
+    font-size: 10px;
+    transition: all 0.3s ease;
+}
+
+.social-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.social-icon:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-content::before {
+        display: none;
+    }
+
+    .footer-left {
+        flex: none;
+        align-self: center;
+        text-align: center;
+    }
+
+    .footer-logo-image {
+        margin: 0 auto;
+    }
+
+    .footer-phone-text {
+        font-size: 20px;
+        justify-content: center;
+    }
+
+    .footer-right {
+        flex: none;
+        padding-left: 0;
+        align-self: stretch;
+        width: 100%;
+    }
+
+    .footer-contact-info {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 20px;
+        grid-template-areas:
+            "business"
+            "social"
+            "copyright";
+        text-align: center;
+    }
+
+    .social-section {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .footer-copyright {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+}
+
+/* Top Button Styles */
+.top-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--color-secondary, #658399);
+    opacity: 0.8;
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.top-button:hover {
+    background-color: var(--color-secondary, #658399);
+    opacity: 0.7;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.top-button.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.top-button svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Hide on mobile devices */
+@media (max-width: 768px) {
+    .top-button {
+        display: none;
+    }
+}
+
+/* ── 푸터 농어촌민박사업자 이미지 (템플릿 확장) ─────────────────────
+   customFields.footer.ruralStayMark 가 있을 때만 매퍼가 노출한다(마크업 기본 숨김).
+   오른쪽 사업자정보 블록(.footer-business-info) 맨 위, 대표자명 줄 위에 둔다.
+   정렬은 사업자정보 텍스트를 따른다 (데스크톱 왼쪽, 모바일 가운데).
+   표시마크 이미지는 세로형(마크 + 신고번호 박스)이라 폭을 고정(PC 180px / 모바일 160px)하고 높이는 비율에 맡긴다.
+   신고번호가 읽히도록 모바일에서도 160px 아래로 줄이지 않는다. 단 여러 장(최대 3장)은 한 줄에 두고, 칸이 모자라면 매퍼가 장마다 max-width 를 나눠 함께 줄인다. */
+.footer-rural-stay-mark-wrap {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 12px;
+}
+
+.footer-rural-stay-mark {
+    display: block;
+    width: 180px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+@media (max-width: 768px) {
+    .footer-rural-stay-mark {
+        width: 160px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-rural-stay-mark-wrap {
+        justify-content: center;
+    }
+}
+
+/* 실시간 달력: 이 푸터의 글꼴·사업자 정보 텍스트 크기와 색을 따른다. */
+[data-footer-calendar-link][data-footer-calendar-link] {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    color: inherit;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    padding: 6px 10px;
+    margin: 8px 0;
+    text-decoration: none;
+}
+[data-footer-calendar-link]:hover { opacity: 0.8; }
+[data-footer-calendar-link]:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+@media (max-width: 767px) {
+    [data-footer-calendar-link][data-footer-calendar-link] { font-size: 13px; }
+}
