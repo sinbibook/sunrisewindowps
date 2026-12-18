@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.36.0",
-    "generatedAt": "2026-12-18T02:40:46.006660899Z",
+    "version": "1.37.0",
+    "generatedAt": "2026-12-18T06:28:05.116463943Z",
     "templateType": "full_banner_wipe",
     "propertyId": "01a21bea-2bb7-7281-96df-ddc9f8cbed09",
     "homepageId": "01a23ed1-f06b-787b-888a-d9da00e2967f"
@@ -1596,7 +1596,7 @@
     {
       "id": "01a22b7a-0a2c-726d-84a5-32eb2c9b19be",
       "name": "데이지 (리모델링/더블1/오션뷰/사계절바베큐)",
-      "description": "분리형, 거실1+침대룸(더블침대1,싱글침대1)+주방1+화장실1\r\n바다전망, 12평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,와이파이,인덕션,화장대,테라스,커피포트",
+      "description": "분리형, 거실1+침대룸(더블침대1)+주방1+화장실1\r\n바다전망, 15평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,와이파이,인덕션,화장대,테라스,식탁,커피포트",
       "roomInfo": "",
       "usageGuide": "",
       "group": null,
@@ -1668,7 +1668,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a27866-f17a-74b0-a5bb-3577666dbd9b",
+              "id": "01a287d5-d155-72ed-a9ef-cd3c43609b19",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/04/sgxWRQmDhG82.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1678,7 +1678,7 @@
           ],
           "interior": [
             {
-              "id": "01a27866-f17a-758c-a20d-abd8a6bd5c81",
+              "id": "01a287d5-d155-732e-9d98-5e03c174b699",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/04/J3OMED4guNWA.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1686,7 +1686,7 @@
               "blockId": null
             },
             {
-              "id": "01a27866-f17a-764b-92ec-6e45666e19da",
+              "id": "01a287d5-d155-7369-a473-f71072cc3b90",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/04/mt7VR9MxAdey.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1694,7 +1694,7 @@
               "blockId": null
             },
             {
-              "id": "01a27866-f17a-76e2-aa43-049598b04b49",
+              "id": "01a287d5-d155-73b1-8ca4-5ea880d10c57",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/04/aUzyg7m3MBRc.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1702,7 +1702,7 @@
               "blockId": null
             },
             {
-              "id": "01a27866-f17a-77ef-87a2-4ae6848e3e08",
+              "id": "01a287d5-d155-742d-905f-a0cd8ec1d47b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/04/z6PBqEaSj0Yb.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1710,7 +1710,7 @@
               "blockId": null
             },
             {
-              "id": "01a27866-f17a-7899-91ab-68a7ee4215fd",
+              "id": "01a287d5-d155-7468-8260-9e1e80bad4fe",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/04/gnrV4ljaOAmK.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1718,7 +1718,7 @@
               "blockId": null
             },
             {
-              "id": "01a27866-f17a-78e6-b6d1-9c87863a109c",
+              "id": "01a287d5-d155-748b-90f1-1b5d2696ce58",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/04/rnLWDHCfpPtv.jpg",
               "sortOrder": 7,
               "description": "",
